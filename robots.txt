@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wfsmith10.github.io/field-service-software-guide/sitemap.xml
+Sitemap: https://wfsmith10.github.io/replacement-filter-finder/sitemap.xml
